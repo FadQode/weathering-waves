@@ -30,9 +30,9 @@ export default function Home() {
 
           {/* RIGHT: location pin + CTA (floating style like reference) */}
           <aside className="space-y-6">
-            <div className="p-4 rounded-2xl bg-white/6 backdrop-blur-sm text-white/90">
+            <div className="p-4 rounded-2xl bg-black/10 border-white/10 backdrop-blur-sm text-white/90">
               <div className="flex items-center gap-3">
-                <div className="w-9 h-9 rounded-full bg-white/8 flex items-center justify-center">📍</div>
+                <div className="w-9 h-9 rounded-full bg-black/10  flex items-center justify-center">📍</div>
                 <div>
                   <div className="text-xs opacity-80">МОСКВА</div>
                   <div className="text-sm font-semibold">20:15</div>
